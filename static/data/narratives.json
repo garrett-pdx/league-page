@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T22:03:00",
+ "generated": "2026-12-03T22:02:55",
  "note": "Derived from weeks.json by scripts/derive-narratives.py. Authoring aid, not fetched at runtime. Regenerate after a season with: python3 scripts/derive-narratives.py",
  "definitions": [
   "Game scores are official: a commissioner override (custom_points) beats the computed score. Overridden: 2024 week 8, tuckersdumbteam 137.74 v BBrown16 122.54 (computed 150.34 to 148.74). Facts quoting one say so.",
@@ -671,7 +671,7 @@
     "points": 183.4,
     "starts": 8
    },
-   "text": "Kenneth Walker III was Gurret's 2026 MVP: 183.4 points in his starting lineup (8 starts; 2026 so far, through week 11)."
+   "text": "Kenneth Walker III was Gurret's 2026 MVP: 183.4 points in his starting lineup (8 starts; 2026 so far, through week 12)."
   },
   {
    "category": "season_mvp",
@@ -684,10 +684,10 @@
     "4984"
    ],
    "values": {
-    "points": 259.7,
-    "starts": 10
+    "points": 263.2,
+    "starts": 11
    },
-   "text": "Josh Allen was TnT44's 2026 MVP: 259.7 points in his starting lineup (10 starts; 2026 so far, through week 11)."
+   "text": "Josh Allen was TnT44's 2026 MVP: 263.2 points in his starting lineup (11 starts; 2026 so far, through week 12)."
   },
   {
    "category": "season_mvp",
@@ -697,13 +697,13 @@
     "605683461667229696"
    ],
    "players": [
-    "7564"
+    "6813"
    ],
    "values": {
-    "points": 166.4,
-    "starts": 10
+    "points": 187.0,
+    "starts": 12
    },
-   "text": "Ja'Marr Chase was mikestreinz's 2026 MVP: 166.4 points in his starting lineup (10 starts; 2026 so far, through week 11)."
+   "text": "Jonathan Taylor was mikestreinz's 2026 MVP: 187.0 points in his starting lineup (12 starts; 2026 so far, through week 12)."
   },
   {
    "category": "season_mvp",
@@ -716,10 +716,10 @@
     "9221"
    ],
    "values": {
-    "points": 258.7,
-    "starts": 10
+    "points": 304.4,
+    "starts": 11
    },
-   "text": "Jahmyr Gibbs was tuckersdumbteam's 2026 MVP: 258.7 points in his starting lineup (10 starts; 2026 so far, through week 11)."
+   "text": "Jahmyr Gibbs was tuckersdumbteam's 2026 MVP: 304.4 points in his starting lineup (11 starts; 2026 so far, through week 12)."
   },
   {
    "category": "season_mvp",
@@ -732,10 +732,10 @@
     "6786"
    ],
    "values": {
-    "points": 208.2,
-    "starts": 11
+    "points": 225.1,
+    "starts": 12
    },
-   "text": "CeeDee Lamb was paulslaats's 2026 MVP: 208.2 points in his starting lineup (11 starts; 2026 so far, through week 11)."
+   "text": "CeeDee Lamb was paulslaats's 2026 MVP: 225.1 points in his starting lineup (12 starts; 2026 so far, through week 12)."
   },
   {
    "category": "season_mvp",
@@ -748,10 +748,10 @@
     "3294"
    ],
    "values": {
-    "points": 287.8,
-    "starts": 11
+    "points": 317.3,
+    "starts": 12
    },
-   "text": "Dak Prescott was jonahcartwright's 2026 MVP: 287.8 points in his starting lineup (11 starts; 2026 so far, through week 11)."
+   "text": "Dak Prescott was jonahcartwright's 2026 MVP: 317.3 points in his starting lineup (12 starts; 2026 so far, through week 12)."
   },
   {
    "category": "season_mvp",
@@ -764,10 +764,10 @@
     "6770"
    ],
    "values": {
-    "points": 260.4,
-    "starts": 8
+    "points": 281.6,
+    "starts": 9
    },
-   "text": "Joe Burrow was kshoyer's 2026 MVP: 260.4 points in his starting lineup (8 starts; 2026 so far, through week 11)."
+   "text": "Joe Burrow was kshoyer's 2026 MVP: 281.6 points in his starting lineup (9 starts; 2026 so far, through week 12)."
   },
   {
    "category": "season_mvp",
@@ -780,10 +780,10 @@
     "4046"
    ],
    "values": {
-    "points": 117.3,
-    "starts": 4
+    "points": 122.5,
+    "starts": 5
    },
-   "text": "Patrick Mahomes was BBrown16's 2026 MVP: 117.3 points in his starting lineup (4 starts; 2026 so far, through week 11)."
+   "text": "Patrick Mahomes was BBrown16's 2026 MVP: 122.5 points in his starting lineup (5 starts; 2026 so far, through week 12)."
   },
   {
    "category": "season_mvp",
@@ -796,10 +796,10 @@
     "9509"
    ],
    "values": {
-    "points": 176.2,
-    "starts": 10
+    "points": 201.5,
+    "starts": 11
    },
-   "text": "Bijan Robinson was Kabroa's 2026 MVP: 176.2 points in his starting lineup (10 starts; 2026 so far, through week 11)."
+   "text": "Bijan Robinson was Kabroa's 2026 MVP: 201.5 points in his starting lineup (11 starts; 2026 so far, through week 12)."
   },
   {
    "category": "season_mvp",
@@ -812,10 +812,10 @@
     "9488"
    ],
    "values": {
-    "points": 223.7,
-    "starts": 10
+    "points": 247.0,
+    "starts": 11
    },
-   "text": "Jaxon Smith-Njigba was malstol's 2026 MVP: 223.7 points in his starting lineup (10 starts; 2026 so far, through week 11)."
+   "text": "Jaxon Smith-Njigba was malstol's 2026 MVP: 247.0 points in his starting lineup (11 starts; 2026 so far, through week 12)."
   },
   {
    "category": "career_mvp",
@@ -831,7 +831,7 @@
     "points": 700.4,
     "starts": 45
    },
-   "text": "No player has scored more in Gurret's starting lineup than Amon-Ra St. Brown: 700.4 points in 45 starts (2022-2026, 2026 through week 11, postseason included)."
+   "text": "No player has scored more in Gurret's starting lineup than Amon-Ra St. Brown: 700.4 points in 45 starts (2022-2026, 2026 through week 12, postseason included)."
   },
   {
    "category": "career_mvp",
@@ -847,7 +847,7 @@
     "points": 476.5,
     "starts": 29
    },
-   "text": "No player has scored more in TnT44's starting lineup than Josh Jacobs: 476.5 points in 29 starts (2022-2026, 2026 through week 11, postseason included)."
+   "text": "No player has scored more in TnT44's starting lineup than Josh Jacobs: 476.5 points in 29 starts (2022-2026, 2026 through week 12, postseason included)."
   },
   {
    "category": "career_mvp",
@@ -860,10 +860,10 @@
     "7564"
    ],
    "values": {
-    "points": 1090.1,
-    "starts": 66
+    "points": 1092.1,
+    "starts": 67
    },
-   "text": "No player has scored more in mikestreinz's starting lineup than Ja'Marr Chase: 1090.1 points in 66 starts (2022-2026, 2026 through week 11, postseason included)."
+   "text": "No player has scored more in mikestreinz's starting lineup than Ja'Marr Chase: 1092.1 points in 67 starts (2022-2026, 2026 through week 12, postseason included)."
   },
   {
    "category": "career_mvp",
@@ -879,7 +879,7 @@
     "points": 1244.4,
     "starts": 47
    },
-   "text": "No player has scored more in tuckersdumbteam's starting lineup than Josh Allen: 1244.4 points in 47 starts (2022-2026, 2026 through week 11, postseason included)."
+   "text": "No player has scored more in tuckersdumbteam's starting lineup than Josh Allen: 1244.4 points in 47 starts (2022-2026, 2026 through week 12, postseason included)."
   },
   {
    "category": "career_mvp",
@@ -892,10 +892,10 @@
     "6786"
    ],
    "values": {
-    "points": 605.1,
-    "starts": 40
+    "points": 622.0,
+    "starts": 41
    },
-   "text": "No player has scored more in paulslaats's starting lineup than CeeDee Lamb: 605.1 points in 40 starts (2022-2026, 2026 through week 11, postseason included)."
+   "text": "No player has scored more in paulslaats's starting lineup than CeeDee Lamb: 622.0 points in 41 starts (2022-2026, 2026 through week 12, postseason included)."
   },
   {
    "category": "career_mvp",
@@ -905,13 +905,13 @@
     "612407006212468736"
    ],
    "players": [
-    "3163"
+    "3294"
    ],
    "values": {
-    "points": 434.1,
+    "points": 435.2,
     "starts": 19
    },
-   "text": "No player has scored more in jonahcartwright's starting lineup than Jared Goff: 434.1 points in 19 starts (2022-2026, 2026 through week 11, postseason included)."
+   "text": "No player has scored more in jonahcartwright's starting lineup than Dak Prescott: 435.2 points in 19 starts (2022-2026, 2026 through week 12, postseason included)."
   },
   {
    "category": "career_mvp",
@@ -927,7 +927,7 @@
     "points": 815.7,
     "starts": 33
    },
-   "text": "No player has scored more in kshoyer's starting lineup than Jalen Hurts: 815.7 points in 33 starts (2022-2026, 2026 through week 11, postseason included)."
+   "text": "No player has scored more in kshoyer's starting lineup than Jalen Hurts: 815.7 points in 33 starts (2022-2026, 2026 through week 12, postseason included)."
   },
   {
    "category": "career_mvp",
@@ -943,7 +943,7 @@
     "points": 418.1,
     "starts": 15
    },
-   "text": "No player has scored more in JJJet's starting lineup than Patrick Mahomes: 418.1 points in 15 starts (2022-2026, 2026 through week 11, postseason included)."
+   "text": "No player has scored more in JJJet's starting lineup than Patrick Mahomes: 418.1 points in 15 starts (2022-2026, 2026 through week 12, postseason included)."
   },
   {
    "category": "career_mvp",
@@ -959,7 +959,7 @@
     "points": 631.4,
     "starts": 27
    },
-   "text": "No player has scored more in Kabroa's starting lineup than Jalen Hurts: 631.4 points in 27 starts (2022-2026, 2026 through week 11, postseason included)."
+   "text": "No player has scored more in Kabroa's starting lineup than Jalen Hurts: 631.4 points in 27 starts (2022-2026, 2026 through week 12, postseason included)."
   },
   {
    "category": "career_mvp",
@@ -975,7 +975,7 @@
     "points": 588.6,
     "starts": 46
    },
-   "text": "No player has scored more in malstol's starting lineup than Breece Hall: 588.6 points in 46 starts (2022-2026, 2026 through week 11, postseason included)."
+   "text": "No player has scored more in malstol's starting lineup than Breece Hall: 588.6 points in 46 starts (2022-2026, 2026 through week 12, postseason included)."
   },
   {
    "category": "career_mvp",
@@ -991,7 +991,7 @@
     "points": 551.2,
     "starts": 35
    },
-   "text": "No player has scored more in BBrown16's starting lineup than De'Von Achane: 551.2 points in 35 starts (2022-2026, 2026 through week 11, postseason included)."
+   "text": "No player has scored more in BBrown16's starting lineup than De'Von Achane: 551.2 points in 35 starts (2022-2026, 2026 through week 12, postseason included)."
   },
   {
    "category": "league_season_leader",
@@ -1170,10 +1170,24 @@
     "3294"
    ],
    "values": {
-    "points": 287.8,
+    "points": 317.3,
     "rank": 1
    },
-   "text": "Dak Prescott was the 1st highest-scoring player in the league's starting lineups in 2026, with 287.8 (2026 so far, through week 11)."
+   "text": "Dak Prescott was the 1st highest-scoring player in the league's starting lineups in 2026, with 317.3 (2026 so far, through week 12)."
+  },
+  {
+   "category": "league_season_leader",
+   "season": "2026",
+   "week": null,
+   "managers": [],
+   "players": [
+    "9221"
+   ],
+   "values": {
+    "points": 304.4,
+    "rank": 2
+   },
+   "text": "Jahmyr Gibbs was the 2nd highest-scoring player in the league's starting lineups in 2026, with 304.4 (2026 so far, through week 12)."
   },
   {
    "category": "league_season_leader",
@@ -1184,24 +1198,10 @@
     "6770"
    ],
    "values": {
-    "points": 260.4,
-    "rank": 2
-   },
-   "text": "Joe Burrow was the 2nd highest-scoring player in the league's starting lineups in 2026, with 260.4 (2026 so far, through week 11)."
-  },
-  {
-   "category": "league_season_leader",
-   "season": "2026",
-   "week": null,
-   "managers": [],
-   "players": [
-    "4984"
-   ],
-   "values": {
-    "points": 259.7,
+    "points": 281.6,
     "rank": 3
    },
-   "text": "Josh Allen was the 3rd highest-scoring player in the league's starting lineups in 2026, with 259.7 (2026 so far, through week 11)."
+   "text": "Joe Burrow was the 3rd highest-scoring player in the league's starting lineups in 2026, with 281.6 (2026 so far, through week 12)."
   },
   {
    "category": "top_week_performance",
@@ -1843,9 +1843,9 @@
    "players": [],
    "values": {
     "count": 9,
-    "games": 62
+    "games": 63
    },
-   "text": "BBrown16 has started the optimal lineup 9 times in 62 games (postseason included)."
+   "text": "BBrown16 has started the optimal lineup 9 times in 63 games (postseason included)."
   },
   {
    "category": "perfect_lineups",
@@ -1856,10 +1856,10 @@
    ],
    "players": [],
    "values": {
-    "count": 6,
-    "games": 79
+    "count": 7,
+    "games": 80
    },
-   "text": "tuckersdumbteam has started the optimal lineup 6 times in 79 games (postseason included)."
+   "text": "tuckersdumbteam has started the optimal lineup 7 times in 80 games (postseason included)."
   },
   {
    "category": "perfect_lineups",
@@ -1871,9 +1871,9 @@
    "players": [],
    "values": {
     "count": 5,
-    "games": 77
+    "games": 78
    },
-   "text": "Kabroa has started the optimal lineup 5 times in 77 games (postseason included)."
+   "text": "Kabroa has started the optimal lineup 5 times in 78 games (postseason included)."
   },
   {
    "category": "perfect_lineups",
@@ -1885,9 +1885,9 @@
    "players": [],
    "values": {
     "count": 5,
-    "games": 79
+    "games": 80
    },
-   "text": "mikestreinz has started the optimal lineup 5 times in 79 games (postseason included)."
+   "text": "mikestreinz has started the optimal lineup 5 times in 80 games (postseason included)."
   },
   {
    "category": "perfect_lineups",
@@ -1899,9 +1899,9 @@
    "players": [],
    "values": {
     "count": 4,
-    "games": 73
+    "games": 74
    },
-   "text": "TnT44 has started the optimal lineup 4 times in 73 games (postseason included)."
+   "text": "TnT44 has started the optimal lineup 4 times in 74 games (postseason included)."
   },
   {
    "category": "perfect_lineups",
@@ -1913,9 +1913,9 @@
    "players": [],
    "values": {
     "count": 4,
-    "games": 77
+    "games": 78
    },
-   "text": "malstol has started the optimal lineup 4 times in 77 games (postseason included)."
+   "text": "malstol has started the optimal lineup 4 times in 78 games (postseason included)."
   },
   {
    "category": "perfect_lineups",
@@ -1927,9 +1927,9 @@
    "players": [],
    "values": {
     "count": 3,
-    "games": 75
+    "games": 76
    },
-   "text": "jonahcartwright has started the optimal lineup 3 times in 75 games (postseason included)."
+   "text": "jonahcartwright has started the optimal lineup 3 times in 76 games (postseason included)."
   },
   {
    "category": "perfect_lineups",
@@ -1941,9 +1941,9 @@
    "players": [],
    "values": {
     "count": 2,
-    "games": 79
+    "games": 80
    },
-   "text": "kshoyer has started the optimal lineup 2 times in 79 games (postseason included)."
+   "text": "kshoyer has started the optimal lineup 2 times in 80 games (postseason included)."
   },
   {
    "category": "perfect_lineups",
@@ -1955,9 +1955,9 @@
    "players": [],
    "values": {
     "count": 2,
-    "games": 79
+    "games": 80
    },
-   "text": "paulslaats has started the optimal lineup 2 times in 79 games (postseason included)."
+   "text": "paulslaats has started the optimal lineup 2 times in 80 games (postseason included)."
   },
   {
    "category": "bench_outscored_starters",
@@ -2338,6 +2338,22 @@
   },
   {
    "category": "biggest_blowout",
+   "season": "2026",
+   "week": 12,
+   "managers": [
+    "611664340277383168",
+    "870570674836656128"
+   ],
+   "players": [],
+   "values": {
+    "margin": 76.2,
+    "winner_points": 172.3,
+    "loser_points": 96.0
+   },
+   "text": "tuckersdumbteam buried paulslaats by 76.2 in week 12 of 2026, 172.3 to 96.0."
+  },
+  {
+   "category": "biggest_blowout",
    "season": "2023",
    "week": 16,
    "managers": [
@@ -2383,22 +2399,6 @@
     "loser_points": 86.1
    },
    "text": "kshoyer buried malstol by 73.6 in week 14 of 2024, 159.6 to 86.1."
-  },
-  {
-   "category": "biggest_blowout",
-   "season": "2023",
-   "week": 10,
-   "managers": [
-    "76909640692416512",
-    "850475150817234944"
-   ],
-   "players": [],
-   "values": {
-    "margin": 71.5,
-    "winner_points": 131.4,
-    "loser_points": 59.8
-   },
-   "text": "Gurret buried malstol by 71.5 in week 10 of 2023, 131.4 to 59.8."
   },
   {
    "category": "unluckiest_loss",
@@ -2914,9 +2914,9 @@
    ],
    "players": [],
    "values": {
-    "length": 21
+    "length": 22
    },
-   "text": "TnT44's longest losing run is 21 games, 2025 week 6 through 2026 week 11."
+   "text": "TnT44's longest losing run is 22 games, 2025 week 6 through 2026 week 12."
   },
   {
    "category": "longest_win_streak",
@@ -3071,6 +3071,42 @@
    "season": null,
    "week": null,
    "managers": [
+    "611630747161358336",
+    "76909640692416512"
+   ],
+   "players": [],
+   "values": {
+    "wins_first": 6,
+    "wins_second": 5,
+    "ties": 0,
+    "points_first": 1179.4,
+    "points_second": 1236.5
+   },
+   "text": "kshoyer and Gurret have met 11 times: 6-5 to kshoyer, 1179.4 against 1236.5 all told."
+  },
+  {
+   "category": "head_to_head",
+   "season": null,
+   "week": null,
+   "managers": [
+    "605683461667229696",
+    "611697269254791168"
+   ],
+   "players": [],
+   "values": {
+    "wins_first": 8,
+    "wins_second": 2,
+    "ties": 0,
+    "points_first": 1210.7,
+    "points_second": 946.9
+   },
+   "text": "mikestreinz and TnT44 have met 10 times: 8-2 to mikestreinz, 1210.7 against 946.9 all told."
+  },
+  {
+   "category": "head_to_head",
+   "season": null,
+   "week": null,
+   "managers": [
     "611664340277383168",
     "850475150817234944"
    ],
@@ -3119,24 +3155,6 @@
     "points_second": 1145.2
    },
    "text": "mikestreinz and jonahcartwright have met 10 times: 5-5 to mikestreinz, 1148.8 against 1145.2 all told."
-  },
-  {
-   "category": "head_to_head",
-   "season": null,
-   "week": null,
-   "managers": [
-    "611630747161358336",
-    "76909640692416512"
-   ],
-   "players": [],
-   "values": {
-    "wins_first": 5,
-    "wins_second": 5,
-    "ties": 0,
-    "points_first": 1080.8,
-    "points_second": 1138.9
-   },
-   "text": "kshoyer and Gurret have met 10 times: 5-5 to kshoyer, 1080.8 against 1138.9 all told."
   },
   {
    "category": "head_to_head",
@@ -3233,18 +3251,18 @@
    "season": null,
    "week": null,
    "managers": [
-    "605683461667229696",
-    "611697269254791168"
+    "611664340277383168",
+    "870570674836656128"
    ],
    "players": [],
    "values": {
     "wins_first": 7,
     "wins_second": 2,
     "ties": 0,
-    "points_first": 1093.6,
-    "points_second": 871.5
+    "points_first": 1058.6,
+    "points_second": 936.2
    },
-   "text": "mikestreinz and TnT44 have met 9 times: 7-2 to mikestreinz, 1093.6 against 871.5 all told."
+   "text": "tuckersdumbteam and paulslaats have met 9 times: 7-2 to tuckersdumbteam, 1058.6 against 936.2 all told."
   },
   {
    "category": "head_to_head",
@@ -3378,6 +3396,24 @@
    "week": null,
    "managers": [
     "611649934390870016",
+    "850475150817234944"
+   ],
+   "players": [],
+   "values": {
+    "wins_first": 4,
+    "wins_second": 5,
+    "ties": 0,
+    "points_first": 982.4,
+    "points_second": 996.6
+   },
+   "text": "Kabroa and malstol have met 9 times: 4-5 to malstol, 982.4 against 996.6 all told."
+  },
+  {
+   "category": "head_to_head",
+   "season": null,
+   "week": null,
+   "managers": [
+    "611649934390870016",
     "999190763323944960"
    ],
    "players": [],
@@ -3389,24 +3425,6 @@
     "points_second": 869.5
    },
    "text": "Kabroa and BBrown16 have met 9 times: 3-6 to BBrown16, 911.9 against 869.5 all told."
-  },
-  {
-   "category": "head_to_head",
-   "season": null,
-   "week": null,
-   "managers": [
-    "611664340277383168",
-    "870570674836656128"
-   ],
-   "players": [],
-   "values": {
-    "wins_first": 6,
-    "wins_second": 2,
-    "ties": 0,
-    "points_first": 886.4,
-    "points_second": 840.1
-   },
-   "text": "tuckersdumbteam and paulslaats have met 8 times: 6-2 to tuckersdumbteam, 886.4 against 840.1 all told."
   },
   {
    "category": "head_to_head",
@@ -3593,18 +3611,18 @@
    "season": null,
    "week": null,
    "managers": [
-    "611649934390870016",
-    "850475150817234944"
+    "612407006212468736",
+    "999190763323944960"
    ],
    "players": [],
    "values": {
-    "wins_first": 3,
-    "wins_second": 5,
+    "wins_first": 5,
+    "wins_second": 3,
     "ties": 0,
-    "points_first": 841.5,
-    "points_second": 884.3
+    "points_first": 953.3,
+    "points_second": 813.7
    },
-   "text": "Kabroa and malstol have met 8 times: 3-5 to malstol, 841.5 against 884.3 all told."
+   "text": "jonahcartwright and BBrown16 have met 8 times: 5-3 to jonahcartwright, 953.3 against 813.7 all told."
   },
   {
    "category": "head_to_head",
@@ -3713,24 +3731,6 @@
     "points_second": 718.3
    },
    "text": "tuckersdumbteam and BBrown16 have met 7 times: 3-4 to BBrown16, 682.2 against 718.3 all told (2024 week 8 counted at the commissioner's override score)."
-  },
-  {
-   "category": "head_to_head",
-   "season": null,
-   "week": null,
-   "managers": [
-    "612407006212468736",
-    "999190763323944960"
-   ],
-   "players": [],
-   "values": {
-    "wins_first": 4,
-    "wins_second": 3,
-    "ties": 0,
-    "points_first": 817.0,
-    "points_second": 746.6
-   },
-   "text": "jonahcartwright and BBrown16 have met 7 times: 4-3 to jonahcartwright, 817.0 against 746.6 all told."
   },
   {
    "category": "head_to_head",
@@ -4259,10 +4259,10 @@
    ],
    "values": {
     "round": 8,
-    "points": 287.8,
-    "starts": 11
+    "points": 317.3,
+    "starts": 12
    },
-   "text": "Dak Prescott went in round 8 of the 2026 draft to jonahcartwright and scored 287.8 in his starting lineup that season (11 starts; 2026 so far, through week 11)."
+   "text": "Dak Prescott went in round 8 of the 2026 draft to jonahcartwright and scored 317.3 in his starting lineup that season (12 starts; 2026 so far, through week 12)."
   },
   {
    "category": "draft_bust",
@@ -4279,7 +4279,7 @@
     "points": 5.9,
     "starts": 3
    },
-   "text": "BBrown16 spent a round 3 pick on Colston Loveland in 2026 and got 5.9 points from him in the starting lineup (3 starts; 2026 so far, through week 11)."
+   "text": "BBrown16 spent a round 3 pick on Colston Loveland in 2026 and got 5.9 points from him in the starting lineup (3 starts; 2026 so far, through week 12)."
   },
   {
    "category": "best_keeper",
