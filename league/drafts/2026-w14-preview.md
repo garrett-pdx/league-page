@@ -1,0 +1,86 @@
+# THE MUDD REPORT — WEEK 14 PREVIEW
+
+*Thursday Dec 10 · Week 13 in the books · Vikings @ Patriots tonight · 4 min read*
+
+## THE QUARTERBACK HE LET GO
+
+**Tucker changed quarterbacks at 4:48 p.m. Pacific last Thursday.** He added Kirk Cousins and released Bryce Young, his since Week 6. On Sunday Young scored 24.20 for nobody, and Cousins beat him by 1.48 in Tucker's lineup.
+
+It was the right call. It has a sequel. On Wednesday, with Dak Prescott's Cowboys on bye, Jonah picked Young up for nothing. He starts him this week. Against Tucker.
+
+Sleeper has Young at QB9 and Cousins at QB12, so Tucker kept the quarterback it likes less. Cousins plays tonight, which means Tucker finds out first.
+
+## THE WAIVER WIRE
+
+| Player | Claimed by | Bid |
+| --- | --- | --- |
+| Samaje Perine | mikestreinz | $15 |
+| Pat Bryant | mikestreinz | $9 |
+| T.J. Hockenson | Gurret | $1 |
+| Cam Ward | Gurret | $0, failed |
+
+**Streinz spent 24 dollars and started none of it.** Perine cost nothing when paulslaats added him in Week 12, and paulslaats let him go five days later. Streinz paid $15 for him and released Alvin Kamara, who has scored 2.80 in his last two games, to make room. Bryant caught two touchdowns as a free agent on Sunday and scored 27.50. Both are on the bench.
+
+**Gurret's claim for Cam Ward failed because he had no room for him.** Ward scored 30.10 on Sunday. On Wednesday morning Gurret released Jayden Daniels, his tenth-round pick, who was listed out on Monday. As of Thursday afternoon Sleeper lists Daniels with no injury designation and projects him QB14; Ward is QB15. Both are free agents. Gurret goes into the week with one quarterback, Jared Goff, and two players on bye on his bench. Hockenson, the $1 claim, is a second attempt: his $0 bid for him failed in Week 10.
+
+**Keenan Allen has been released by a fourth manager.** Jonah added him on Saturday and let him go on Wednesday, after one Sunday on his bench. paulslaats, Gurret and TnT44 had already tried.
+
+## THE TABLE
+
+| Team | W-L | PF |
+| --- | --- | --- |
+| paulslaats | 10-3 | 1514.48 |
+| tuckersdumbteam | 9-4 | 1601.28 |
+| jonahcartwright | 9-4 | 1518.08 |
+| Gurret | 9-4 | 1506.42 |
+| mikestreinz | 7-6 | 1280.18 |
+| kshoyer | 6-7 | 1421.22 |
+| malstol | 6-7 | 1383.64 |
+| Kabroa | 5-8 | 1270.92 |
+| BBrown16 | 3-10 | 964.18 |
+| TnT44 | 1-12 | 1121.50 |
+
+Two weeks are left and the field is nearly set. paulslaats is in and a game clear for the top seed; any 9-4 team that wins once more is in. kshoyer and malstol can reach eight wins at most, so they are out with more points than Streinz, who is fifth with the seventh-highest total.
+
+Streinz's path: win twice, and have one of the 9-4 teams lose twice. Even then he would be 226.24 points behind the lowest-scoring of them.
+
+## WEEK 14
+
+### tuckersdumbteam vs jonahcartwright — the winner is in
+
+Tucker leads 5-3 and by 49.32 points, and won Week 5, 126.60 to 112.32. Jonah won the one with stakes, the 2022 semifinal, 124.20 to 108.38. The loser goes to 9-5 with a tough Week 15 still to come: Tucker plays Gurret, Jonah plays paulslaats. Sleeper projects 117.16 to 112.72, Tucker, who starts Jahmyr Gibbs, RB1 and questionable. Jonah starts two questionable receivers, DeVonta Smith and Parker Washington, with Rashee Rice on the bench.
+
+### Gurret vs malstol — a semifinal, a year later
+
+Gurret leads 7-3 and by 185.50, but malstol won the one that mattered: the 2025 semifinal, 129.06 to 125.98, on the way to the title. A Jonah win on Monday night ended the defence, so malstol plays for nothing except the chance to keep Gurret waiting a week. A Gurret win clinches a place. Projected: Gurret 116.58, malstol 107.71. malstol starts three questionable players: Ollie Gordon II, Harold Fannin Jr. and Mike Evans.
+
+### mikestreinz vs BBrown16 — Jonathan Taylor is on the bench
+
+Brenden leads 4-2, won Week 5 98.02 to 61.84, and beat Streinz for fifth place last season by 1.16. Streinz has to win. As of 2:03 p.m. Pacific on Thursday, he starts DK Metcalf, WR40 at 7.27, in a flex. Jonathan Taylor, RB8 at 14.93, sits on his bench. The Colts were on bye last week and play this week; Sleeper lists Taylor with no injury designation. Brenden is projected for 69.95 with Jordan Love on his bench behind Patrick Mahomes, which is the projections' choice too.
+
+### paulslaats vs Kabroa — for the top seed
+
+paulslaats leads 7-2 and by 114.82, and won Week 5 141.66 to 107.20. Kabroa's last win in the series was in 2024. Kabroa is out of the race and projected ahead, 106.50 to 101.74. paulslaats has CeeDee Lamb and Javonte Williams on his bench and the Cowboys on bye, and starts Quinshon Judkins, questionable. Kabroa leaves Brock Bowers, TE1 and questionable, on his bench for Isaiah Likely, TE5. He tends to find out what his bench would have done.
+
+### TnT44 vs kshoyer — nought for seven
+
+**TnT44 has never beaten kshoyer.** Seven meetings, seven losses, and 169.00 points between them; kshoyer won Week 5 153.00 to 94.00. TnT44 goes in with one win this season, ending a streak that began in October 2025. He starts Sam Roush, TE36 at 3.84, over Tyler Warren, TE9 at 8.20. Start Warren and Sleeper's projection reads 100.43 to 97.02, TnT44.
+
+## THURSDAY NIGHT — VIKINGS @ PATRIOTS
+
+As of 2:03 p.m. Pacific on Thursday.
+
+| Starting | Team | Manager |
+| --- | --- | --- |
+| Justin Jefferson | MIN | Gurret |
+| T.J. Hockenson | MIN | Gurret |
+| Kirk Cousins | MIN | tuckersdumbteam |
+| Aaron Jones Sr. | MIN | paulslaats |
+| Jordan Mason | MIN | TnT44 |
+| Rhamondre Stevenson | NE | Kabroa |
+
+Five managers start someone tonight, all but one of them on the Minnesota side. Gurret has two starters and Jordan Addison on his bench; malstol has nobody. Cousins goes before Young does. paulslaats and Kabroa are the only game split down the middle, Jones against Stevenson.
+
+---
+
+Two weeks, four places, five teams still able to take one, and Jonathan Taylor on a bench. Kickoff tonight.
